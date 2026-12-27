@@ -1,0 +1,25 @@
+# Competition data (not redistributed)
+data/*
+!data/.gitkeep
+!data/README.md
+data_pq/
+
+# Outputs, trained boosters, caches, and submissions
+results/
+results-final/
+outputs/
+artifacts/
+*.parquet
+*.npz
+submission*.csv
+
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

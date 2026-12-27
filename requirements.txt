@@ -1,0 +1,15 @@
+# Pinned runtime dependencies for notebooks/DSC0052_IndomaretLabtekV_Notebook.ipynb (v72).
+polars==2.0.0
+pyarrow
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+matplotlib
+gdown
+ipykernel
+nbformat
+nbclient
